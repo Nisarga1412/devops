@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veg Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function showSection(id) {
+            document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+            document.getElementById(id).classList.add("active");
+        }
+    </script>
+</head>
+
+<body onload="showSection('home')">
+
+<header>
+    <a onclick="showSection('home')">Home</a>
+    <a onclick="showSection('menu')">Menu</a>
+    <a onclick="showSection('order')">Order</a>
+    <a onclick="showSection('about')">About</a>
+    <a onclick="showSection('contact')">Contact</a>
+</header>
+
+<!-- HOME -->
+<section id="home">
+    <h1>Welcome to Green Leaf Veg Restaurant</h1>
+    <p>Fresh • Healthy • Pure Vegetarian • Delicious</p>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h1>🌿 Our Veg Menu</h1>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="veg1.jpeg">
+            <h3>Veg Burger</h3>
+            <p>₹80</p>
+        </div>
+
+        <div class="card">
+            <img src="veg2.jpeg">
+            <h3>Veg Thali</h3>
+            <p>₹120</p>
+        </div>
+
+        <div class="card">
+            <img src="veg3.jpeg">
+            <h3>Veg Salad</h3>
+            <p>₹70</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ORDER -->
+<section id="order">
+    <h1>🛒 Order Veg Food</h1>
+
+    <form class="order-box">
+        <select>
+            <option>Veg Burger - ₹80</option>
+            <option>Veg Thali - ₹120</option>
+            <option>Veg Salad - ₹70</option>
+        </select>
+
+        <input type="number" min="1" value="1" placeholder="Quantity">
+        <input type="text" placeholder="Your Name">
+        <textarea placeholder="Delivery Address"></textarea>
+
+        <button>Place Order</button>
+    </form>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>About Us</h1>
+    <p>We are a 100% Veg restaurant serving healthy and delicious meals.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h1>Contact Us</h1>
+    <p>📞 +91 98765 43210</p>
+    <p>📧 greenleafveg@gmail.com</p>
+    <p>📍 MG Road, Bengaluru</p>
+</section>
+
+</body>
+</html>
